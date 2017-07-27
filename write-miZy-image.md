@@ -10,6 +10,9 @@ prefer *16M !!!
 ## MMC hybrid image sd/mmc write
 ```
 dd of=/dev/mmcblk0 < *.MMC.hybrid.bin
+#or 
+zcat *.MMC.hybrid.bin.gz | dd of=/dev/mmcblk0
+
 # reboot or boot from device
 ```
 ## boot from MMC hybrid image and copy system to SPI

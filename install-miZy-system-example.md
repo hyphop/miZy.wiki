@@ -157,45 +157,9 @@ root@miZy:/#
 root@miZy:/# reboot
 root@miZy:/# [  224.398817] Restarting system.
 ```
-
 ## boot from SPI
 
-root@sun8i:/# BOOT_INFO: bootfrom=sd loadfrom=MMC0 loadseq=>MMC0
-LOAD_TIME: uboot 1.206 + system 5.39 ( kernel 1.41 )
-[    6.078697] Disabling IRQ #105
-
-root@miZy:/# overlay save -f
-[i] force mode
-rsync -av --delete --inplace /overlay /tmp/user
-[i] /dev/mtdblock7 /tmp/user.MMC jffs2 ro,noatime 0 0
-[w] /tmp/user mounted as read only
-[i] force mode / remount ro to rw /tmp/user.MMC
-sending incremental file list
-overlay/
-
-sent 61 bytes  received 20 bytes  162.00 bytes/sec
-total size is 0  speedup is 0.00
-[i] force mode / remount rw to ro /tmp/user.MMC
-
-
-root@miZy:/# image_copy_sd_spi yes
-cat: can't open '/sys/block/mmcblk1/device/type': No such file or directory
-[i] sd /dev/mmcblk0 mmc 
-[i] copy from /dev/mmcblk0 to /dev/mtdblock6
-dd if=/dev/mmcblk0 count=1 skip=1
-## FOUND mizy hybrid image info:
-8388608                                                        
-orange_pi_zero_miZy-mini-turbo.MMC.hybrid.8M.8192.bin          
-miZy_spi_image_builder Fri Jul 28 14:33:46 2017 ## hyphop ##   
-
-## WRITE IMAGE CMD:
-> dd if=/dev/mmcblk0 skip=1 bs=8192 count=1024 of=/dev/mtdblock6
-1024+0 records in
-1024+0 records out
-8388608 bytes (8.0MB) copied, 51.609583 seconds, 158.7KB/s
-root@miZy:/# 
-root@miZy:/# reboot
-root@miZy:/# [  224.398817] Restarting system.
+```
 [  224.402376] Restarting Linux version 3.4.113+ (root@sager) (gcc version 5.3.0 (OpenWrt GCC 5.3.0 49975) ) #36 SMP PREEMPT Sun Jul 23 02:20:12 ICT 2017
 [  224.402398] 
 
@@ -284,7 +248,12 @@ BASE:   OpenWrt
 MOD:    base / fast load ## hyphop ##
 root@sun8i:/# ovBOOT_INFO: bootfrom=spi loadfrom=spi loadseq=>spi
 LOAD_TIME: uboot 4.014 + system 5.14 ( kernel 1.40 )
+```
+ok 
 
+## make some changes test
+
+```
 root@miZy:/# echo "make some changes" > /root/file.txt
 
 root@miZy:/# overlay save -f 

@@ -1,4 +1,4 @@
-# mizy download and install example
+# miZy download install SD / SPI example + overlay usage 
 
 you ca do it on host or device
 
@@ -17,6 +17,8 @@ dd of=/dev/mmcblk0 < /tmp/$name
 
 ```
 # boot from MMC/SD
+
+all next listings direct copied from uart/debug console
 
 ```
 [ 2052.692504] Restarting Linux version 3.4.113+ (root@sager) (gcc version 5.3.0 (OpenWrt GCC 5.3.0 49975) ) #36 SMP PREEMPT Sun Jul 23 02:20:12 ICT 2017

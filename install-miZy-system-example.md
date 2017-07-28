@@ -118,6 +118,7 @@ LOAD_TIME: uboot 1.206 + system 5.39 ( kernel 1.41 )
 [    6.078697] Disabling IRQ #105
 ```
 ## do some customization and save / or just check overlay 
+
 ```
 root@miZy:/# overlay save -f
 [i] force mode

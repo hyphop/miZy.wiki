@@ -116,7 +116,9 @@ MOD:    base / fast load ## hyphop ##
 root@sun8i:/# BOOT_INFO: bootfrom=sd loadfrom=MMC0 loadseq=>MMC0
 LOAD_TIME: uboot 1.206 + system 5.39 ( kernel 1.41 )
 [    6.078697] Disabling IRQ #105
-
+```
+## do some customization and save / or just check overlay 
+```
 root@miZy:/# overlay save -f
 [i] force mode
 rsync -av --delete --inplace /overlay /tmp/user
@@ -130,8 +132,9 @@ sent 61 bytes  received 20 bytes  162.00 bytes/sec
 total size is 0  speedup is 0.00
 [i] force mode / remount rw to ro /tmp/user.MMC
 ```
+ok its work ! and ready for copy to SPI
 
-## copy system
+## copy system to SPI
 
 ```
 root@miZy:/# image_copy_sd_spi yes

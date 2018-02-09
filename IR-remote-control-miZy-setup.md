@@ -1,5 +1,11 @@
 # Настроика IR пульта для miZy
 
+![IR setup mizy](https://github.com/hyphop/miZy/blob/master/pics/wiki/ir.2.jpg)
+
+Можно использовать стандартную плату расширения (я ее использую для тестов ) - а можно и самим изготовить 
+
+![IR setup mizy](https://github.com/hyphop/miZy/blob/master/pics/wiki/ir.3.jpg)
+
 используем orange_pi_zero_miZy-music_box-mpd-net-SPI-beta_test сборку от сюда https://github.com/hyphop/miZy/releases
 
 ### заходим на miZy
@@ -196,6 +202,8 @@ b280 audio.vol.up	# VOL UP
 если все отрабатывает как надо тогда запускаем IR демона `ir.daemon`
 
 ### Одновременное использование нескольких пультов
+
+![IR setup mizy](https://github.com/hyphop/miZy/blob/master/pics/wiki/ir.1.jpg)
 
 тут у нас никаких проблемм - у меня используются сразу два разных пульта (сканкоды у них разные)
 и поэтому нужно дублировать комманду для каждого - например:

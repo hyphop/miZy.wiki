@@ -1,3 +1,5 @@
+# Настроика IR пульта для miZy
+
 используем orange_pi_zero_miZy-music_box-mpd-net-SPI-beta_test сборку от сюда https://github.com/hyphop/miZy/releases
 
 ### заходим на miZy

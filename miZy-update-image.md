@@ -20,7 +20,7 @@ mini-turbo/orange_pi_zero_miZy-mini-turbo.MMC.hybrid.8M.8192.bin.gz
 ```
 `mizy_download_image` - загружаем образ 
 
-Пример mizy_download_image mpd/orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid.16M.8192.bin.gz
+Пример `mizy_download_image mpd/orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid.16M.8192.bin.gz`
 
 ```
 [GET] https://github.com/hyphop/miZy/releases/download/mpd/orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid.16M.8192.bin.gz

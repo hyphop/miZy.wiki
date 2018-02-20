@@ -41,10 +41,6 @@ dd of=/dev/mmcblk0 bs=8192 if=/tmp/mpd_orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid
 16785408 bytes (16.0MB) copied, 3.391782 seconds, 4.7MB/s
 ```
 
+Готово
 
-
-
-
-
-
-
+`reboot`

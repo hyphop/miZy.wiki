@@ -1,14 +1,14 @@
 # MPD music player demon - miZy - mod 
 
-**ВНИМАНИЕ! MPD в miZy имеет свои особенности** - мы не используем ни openwrt ни другие сборки, а собираем его сами со своими патчами и прочей обвязкой - (основная цель это сохранить предельной малый обьем - не в ущерб возможностям)
+**ATTENTION! MPD in miZy has its own peculiarities ** - we do not use any OpenWrt or other binaries, and we build it ourselves with our patches and other build options - (the main goal is to keep the smallest size - not to the detriment of the features)
 
-добавленны многие эксперементальные возможности которых нет в стандартном MPD
+added many of the experimental features that are not in the standard MPD
 
 * webdav 
 * extra ffmpeg usage
-* многое другое 
+* much more 
 
-## MPD файлы и конфиги
+## MPD files and configs
 
 ```
 root@miZy:~# mpd --version
@@ -81,8 +81,9 @@ ln -s /tmp/mounts $music/mounts
 cp /opt/mpd_state_1 /tmp/mpd_state
 ```
 
-`/opt/mpd_state_1` - файл состояния 
-пример содержимого
+`/opt/mpd_state_1` - the status file
+example content
+
 ```
 root@miZy:~# cat /opt/mpd_state_1
 ```
@@ -121,18 +122,19 @@ song_end
 playlist_end
 ```
 
-ВНИМАНИЕ! формировать его руками не нужно (хотя и можно) - формирует его сам мпд a когда нам его нужно сохранить (для дальнейшего использования после перезагрузок) делаем так
+ATTENTION! it is not necessary to write it by hand (although it is possible) - it is written by mpd itself. When we need to save it (for further use after reboots), we do so
 
 ```
 cp /tmp/mpd_state /opt/mpd_state_1 
 ```
-ну и сохраням изменения на spi или sd флешке
+
+save changes on the spi or sd flash drive
 
 `save_changes`
 
-теперь можно перезагружаться с востановлением нужного состояния 
+now the desired state will survive reboots
 
-MPD Плэйлисты 
+MPD playlists 
  
 ```
 root@miZy:~# ls -l1 /home/mpd/playlists/

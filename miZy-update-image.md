@@ -1,8 +1,8 @@
 # miZy update image
-## горячее обновление miZy
-выполняем прямо на работающем miZy
+## Hot update miZy
+execute directly on working miZy
 
-`mizy_releases` - загружаем cписок доступных miZy образов
+`mizy_releases` - download the list of available miZy images
 
 ```
 [USAGE] mizy_releases
@@ -20,13 +20,13 @@ mini-turbo/orange_pi_zero_miZy-mini-turbo.MMC.hybrid.8M.8192.bin.gz
 ```
 `mizy_download_image` - загружаем образ 
 
-Пример `mizy_download_image mpd/orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid.16M.8192.bin.gz`
+Example `mizy_download_image mpd/orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid.16M.8192.bin.gz`
 
 ```
 [GET] https://github.com/hyphop/miZy/releases/download/mpd/orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid.16M.8192.bin.gz
 [SAVE] /tmp/mpd_orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid.16M.8192.bin.gz
 ```
-Записываем образ на флеш
+Write the image to the flash
 
 `image_write_sd yes`
 
@@ -41,6 +41,6 @@ dd of=/dev/mmcblk0 bs=8192 if=/tmp/mpd_orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid
 16785408 bytes (16.0MB) copied, 3.391782 seconds, 4.7MB/s
 ```
 
-Готово
+Done
 
 `reboot`

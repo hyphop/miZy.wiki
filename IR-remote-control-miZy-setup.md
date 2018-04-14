@@ -1,18 +1,17 @@
-# Настроика IR пульта для miZy
+# IR receiver setup for miZy
 
 ![IR setup mizy](https://github.com/hyphop/miZy/blob/master/pics/wiki/ir.2.jpg)
 
-Можно использовать стандартную плату расширения (я ее использую для тестов ) - а можно и самим изготовить 
-
+You can use a standard expansion board (I use it for tests) - and you can also make
 ![IR setup mizy](https://github.com/hyphop/miZy/blob/master/pics/wiki/ir.3.jpg)
 
-используем orange_pi_zero_miZy-music_box-mpd-net-SPI-beta_test сборку от сюда https://github.com/hyphop/miZy/releases
+use orange_pi_zero_miZy-music_box-mpd-net-SPI-beta_test from https://github.com/hyphop/miZy/releases
 
-### заходим на miZy
+### Connect to miZy
 
 `ssh root@10.1.1.1`
 
-Проверка модулей ядра необходимых для работы ir пульта
+Check the kernel modules needed to operate the IR remote control
 
 `lsmod | grep ir`
 
@@ -23,11 +22,12 @@ lirc_dev                7846  1 ir_lirc_codec
 rc_core                12751  4 ir_nec_decoder,ir_lirc_codec,sunxi_cir
 sunxi_cir               1601  0 
 ```
-если они не загружены тогда загружаем
+if they are not loaded then run
 
 `ir.setup`
 
-если все нормально тогда видим такой вывод
+if everything is OK then we should see
+
 ```
 rc-core
 sunxi-cir
@@ -36,11 +36,11 @@ ir-lirc-codec
 ir-nec-decoder
 ```
 
-### Проверка и настроика пульта
+### Checking and setting the remote
 
-перед началом останавливаем работающего IR демона `ir.daemon kill`
+First, stop the running IR daemon with `ir.daemon kill`
 
-### тестируем работоспособность
+### Test the receiver
 
 `ir.test`
 
@@ -64,9 +64,10 @@ Properties:
 Testing ... (interrupt to exit)
 ```
 
-теперь берем пульт и начинаем нажимать попочереди нажимать все кнопки
+Now we go to the remote and start to press the keys one by one to press all the buttons.
 
-первый мой пульт выдаст такой результат
+It should give a result like
+
 ```
 Event: time 1518168150.690725, type 4 (EV_MSC), code 4 (MSC_SCAN), value b2dc
 Event: time 1518168150.690737, -------------- SYN_REPORT ------------
@@ -94,11 +95,11 @@ Event: time 1518168160.026597, type 4 (EV_MSC), code 4 (MSC_SCAN), value b280
 Event: time 1518168160.026607, -------------- SYN_REPORT ------------
 ```
 
-если события появляются тогда пульт пригоден для использования
+If you can see events, then the receiver is working
 
 ### IR Daemon
 
-читаем встроенный хелп - для IR демона - он нам как раз теперь и понадобится 
+read the built-in help - for the IR daemon - just run
 
 `ir.daemon --help`
 
@@ -138,12 +139,9 @@ REQUIRE
 	evtest
 ```
 
-## настроика пульта
+## Remote setup
 
-запускаем 
-`ir.daemon test`
-а теперь поочередно жмем кнопки 
-видим такой вывод - из кодов(сканкод) для кнопок
+Run `ir.daemon test` and now we press the buttons one by one. We can see the codes (scancode) for the buttons
 
 ```
 b2dc
@@ -158,23 +156,23 @@ b281
 b280
 ```
 
-далее заносим их в `/etc/ir.daemon.conf`
+further we put them in `/etc/ir.daemon.conf`
 
-синтаксис `/etc/ir.daemon.conf`
+the syntax is `/etc/ir.daemon.conf`
 
-каждая строчка имеет вид
+each line has the form
 
 > IR_CODE CMD
 
-где IR_CODE код для кнопки пульта, а CMD это обычная linux комманда которая вызывается при нажатии кномпи с этим кодом
+where IR_CODE code for the button of the console, and CMD is the usual linux command that is called when the key is pressed with this code
 
-комментарии # 
+comments #
 
-используем встроенный редактор `nano /etc/ir.daemon.conf`
+use the built-in editor `nano /etc/ir.daemon.conf`
 
-### пример /etc/ir.daemon.conf
+### example /etc/ir.daemon.conf
 
-`ir.daemon config` - вывод конфига
+`ir.daemon config` - config output
 
 ```
 ## rc config two
@@ -193,20 +191,20 @@ b281 audio.vol.down	# VOL DOWN
 b280 audio.vol.up	# VOL UP
 ```
 
-Тестируем конфиг 
+Test the config
 
 `daemon=0 verbose=1 ir.daemon`
 
-нажимаем кнопки и проверяем как оно работает)
+push the buttons and check how it works)
 
-если все отрабатывает как надо тогда запускаем IR демона `ir.daemon`
+if everything works as it should then run IR daemon `ir.daemon`
 
-### Одновременное использование нескольких пультов
+### Simultaneous use of several remotes
 
 ![IR setup mizy](https://github.com/hyphop/miZy/blob/master/pics/wiki/ir.1.jpg)
 
-тут у нас никаких проблемм - у меня используются сразу два разных пульта (сканкоды у них разные)
-и поэтому нужно дублировать комманду для каждого - например:
+here we have no problems - I have just two different remote controllers (they use different codes)
+and therefore you need to duplicate the command for each - for example:
 
 `root@miZy:~# ir.daemon config | grep LEFT`
 

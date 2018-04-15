@@ -48,7 +48,7 @@ Other features:
  epoll inotify ipv6 tcp un
 ```
 
-`/opt/mpd_daemon` - скрипт запуска mpd 
+`/opt/mpd_daemon` - start mpd  script
 
 ```
 root@miZy:~# cat /opt/mpd_daemon 
@@ -61,7 +61,7 @@ root@miZy:~# cat /opt/mpd_daemon
 exec nice -n -20 mpd 
 ```
 
-`/opt/mpd.config` - скрипт конфиг mpd
+`/opt/mpd.config` - mpd config
 
 ```
 root@miZy:~# cat /opt/mpd.config

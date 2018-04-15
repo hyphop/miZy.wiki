@@ -18,7 +18,7 @@ mpd/orange-pi-r1-miZy-musicbox-mpd.MMC.hybrid.16M.8192.bin.gz
 mpd/orange-pi-r1-miZy-musicbox-mpd.SPI.16M.bin.gz
 mini-turbo/orange_pi_zero_miZy-mini-turbo.MMC.hybrid.8M.8192.bin.gz
 ```
-`mizy_download_image` - загружаем образ 
+`mizy_download_image` - download image
 
 Example `mizy_download_image mpd/orange-pi-h2-miZy-musicbox-mpd.MMC.hybrid.16M.8192.bin.gz`
 

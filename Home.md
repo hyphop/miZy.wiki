@@ -6,7 +6,7 @@
 
 ## miZy -  tiny fast embedded linux for sunxi Orange Pi devices
 
-+ Orange Pi ZeroZero h2+
++ [Orange Pi ZeroZero h2+](https://github.com/hyphop/miZy/tree/master/pages/orange-pi-zero)
 + Orange Pi Zero Plus2 h3
 + Orange Pi Zero R1
 + and other H2 H3 sunxi boards

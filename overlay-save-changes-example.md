@@ -8,7 +8,9 @@ mkdir MYDIR
 
 ```
 overlay save -f
+```
 
+```
 rsync -av --delete --inplace /overlay /tmp/user
 [i] /dev/mtdblock7 /tmp/user.MMC jffs2 ro,noatime 0 0
 [w] /tmp/user mounted as read only

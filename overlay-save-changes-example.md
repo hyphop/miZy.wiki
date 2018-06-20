@@ -2,7 +2,6 @@
 
 ```
 mkdir MYDIR
-
 ```
 
 # save changes

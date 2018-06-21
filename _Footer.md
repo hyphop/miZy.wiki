@@ -11,3 +11,4 @@
 + [miZy-builder](https://github.com/hyphop/miZy-builder)
 + [miZy-wiki](https://github.com/hyphop/miZy/wiki)
 + [miZy News](https://hyphop.github.io/mizy/#news)
++ [miZy Releases](https://github.com/hyphop/miZy/releases)

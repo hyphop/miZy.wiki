@@ -10,5 +10,4 @@
 + [miZy-openwrt-sdk](https://github.com/hyphop/miZy-openwrt-sdk)
 + [miZy-builder](https://github.com/hyphop/miZy-builder)
 + [miZy-wiki](https://github.com/hyphop/miZy/wiki)
-
 + [miZy News](https://hyphop.github.io/mizy/#news)

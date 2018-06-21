@@ -2,3 +2,11 @@
 
 ![miZy](https://github.com/hyphop/miZy/blob/master/pics/miZy.logo.wb128x64x2.png) [## hyphop ##](https://hyphop.github.io/)
 
++ [miZy](https://github.com/hyphop/miZy)
++ [miZy-uboot](https://github.com/hyphop/miZy-uboot)
++ [miZy-linux-kernel](https://github.com/hyphop/miZy-linux-kernel)
++ [miZy-spi-image-builder](https://github.com/hyphop/miZy-spi-image-builder)
++ [miZy-openwrt-sdk](https://github.com/hyphop/miZy-openwrt-sdk)
++ [miZy-builder](https://github.com/hyphop/miZy-builder)
++ [miZy-wiki](https://github.com/hyphop/miZy/wiki)
+

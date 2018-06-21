@@ -9,6 +9,10 @@
 + [miZy-spi-image-builder](https://github.com/hyphop/miZy-spi-image-builder)
 + [miZy-openwrt-sdk](https://github.com/hyphop/miZy-openwrt-sdk)
 + [miZy-builder](https://github.com/hyphop/miZy-builder)
+
 + [miZy-wiki](https://github.com/hyphop/miZy/wiki)
 + [miZy News](https://hyphop.github.io/mizy/#news)
 + [miZy Releases](https://github.com/hyphop/miZy/releases)
++ [miZy twitter](https://twitter.com/mizy_linux)
+
+

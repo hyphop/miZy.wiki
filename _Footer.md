@@ -1,6 +1,7 @@
 
+[## hyphop ##](https://hyphop.github.io/)
 
-![miZy](https://github.com/hyphop/miZy/blob/master/pics/miZy.logo.wb128x64x2.png) [## hyphop ##](https://hyphop.github.io/)
+![miZy](https://github.com/hyphop/miZy/blob/master/pics/miZy.logo.wb128x64x2.png)
 
 + [miZy](https://github.com/hyphop/miZy)
 + [miZy-uboot](https://github.com/hyphop/miZy-uboot)
@@ -10,3 +11,4 @@
 + [miZy-builder](https://github.com/hyphop/miZy-builder)
 + [miZy-wiki](https://github.com/hyphop/miZy/wiki)
 
++ [miZy News](https://hyphop.github.io/mizy/#news)

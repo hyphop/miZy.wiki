@@ -3,16 +3,12 @@
 
 ![miZy](https://github.com/hyphop/miZy/blob/master/pics/miZy.logo.wb128x64x2.png)
 
-+ [miZy](https://github.com/hyphop/miZy)
-+ [miZy-uboot](https://github.com/hyphop/miZy-uboot)
-+ [miZy-linux-kernel](https://github.com/hyphop/miZy-linux-kernel)
-+ [miZy-spi-image-builder](https://github.com/hyphop/miZy-spi-image-builder)
-+ [miZy-openwrt-sdk](https://github.com/hyphop/miZy-openwrt-sdk)
-+ [miZy-builder](https://github.com/hyphop/miZy-builder)
-
-+ [miZy-wiki](https://github.com/hyphop/miZy/wiki)
-+ [miZy News](https://hyphop.github.io/mizy/#news)
-+ [miZy Releases](https://github.com/hyphop/miZy/releases)
-+ [miZy twitter](https://twitter.com/mizy_linux)
+[miZy](https://github.com/hyphop/miZy) | [miZy-wiki](https://github.com/hyphop/miZy/wiki) | [miZy News](https://hyphop.github.io/mizy/#news)
+--- | --- | ---
+[miZy-uboot](https://github.com/hyphop/miZy-uboot) | [miZy Releases](https://github.com/hyphop/miZy/releases) | [miZy twitter](https://twitter.com/mizy_linux)
+[miZy-linux-kernel](https://github.com/hyphop/miZy-linux-kernel)
+[miZy-spi-image-builder](https://github.com/hyphop/miZy-spi-image-builder)
+[miZy-openwrt-sdk](https://github.com/hyphop/miZy-openwrt-sdk)
+[miZy-builder](https://github.com/hyphop/miZy-builder)
 
 

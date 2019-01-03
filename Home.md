@@ -1,4 +1,8 @@
 # miZy WIKI
+
+## Support Us - Donate
++ https://hyphop.github.io/donate/
+
 ## miZy - tiny fast embedded linux
 
 ![miZy - tiny fast embedded linux](https://github.com/hyphop/miZy/blob/master/pics/mizy.black.2.svg)

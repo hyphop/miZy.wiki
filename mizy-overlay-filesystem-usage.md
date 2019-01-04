@@ -6,7 +6,28 @@
 
 ## examples 
 
-MMC storage, user data in tar.gz 
+MMC storage, user data in jffs
+
+```
+root@s1-hyphop.oil1-1.2:/etc/rc.local.d# overlay info
+[i] dev /dev/mmcblk0
+==miZy mmc header
+16777216                                                       
+orange_pi_zero_miZy-sys2info-id-.MMC.hybrid.16M.8192.bin       
+miZy_spi_image_builder Fri Nov  2 20:44:11 2018 ## hyphop ##   
+==
+[i] parts: uboot=524288;script=65536;dtb=65536;kernel=3801088;initrd=7798784;user=4521984
+[i] total size: 16777216
+[i] user data offset: 12255232
+[i] user data size: 4521984
+[i] LOOP: /dev/loop0
+[i] MTD: /dev/mtd7
+[i] MTDBLK: /dev/mtdblock7
+/dev/mtdblock7 /tmp/user.MMC jffs2 ro,noatime 0 0
+/dev/mtdblock7            4416       272      4144   6% /tmp/user.MMC
+```
+
+MMC storage, if user data in tar.gz 
 
 ```
 overlay info

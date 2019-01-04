@@ -16,6 +16,10 @@ some arithmetic
 2049+0 records out
 16785408 bytes (16.0MB) copied, 0.111218 seconds, 143.9MB/s
 ```
+or remote dump ( there **zeru** is device hostname ) 
+
+`ssh root@zeru dd if=/dev/mmcblk0 bs=8192 count=2049 > /tmp/my_remote_sd_image.img`
+
 ## DUMP from SPI
 /dev/mtdblock6 - full spi flash as block device
 
@@ -25,6 +29,10 @@ some arithmetic
 2048+0 records out
 16777216 bytes (16.0MB) copied, 7.185012 seconds, 2.2MB/s
 ```
+or remote dump ( there **zeru** is device hostname ) 
+
+`ssh root@zeru dd if=/dev/mtdblock6 bs=8192  > /tmp/my_remote_spi_image.img`
+
 # how to get device name fo SD or MMC card
 
 `mmc_info` - simple miZy tool - display name / devname / type for every active storage cards  

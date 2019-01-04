@@ -11,12 +11,20 @@ some arithmetic
 
 ## DUMP from SD
 `dd if=/dev/mmcblk0 bs=8192 count=2049 of=/tmp/my_sd_image.img`
-
+```
+2049+0 records in
+2049+0 records out
+16785408 bytes (16.0MB) copied, 0.111218 seconds, 143.9MB/s
+```
 ## DUMP from SPI
 /dev/mtdblock6 - full spi flash as block device
 
 `dd if=/dev/mtdblock6 bs=8192 of=/tmp/my_spi_image.img`
-
+```
+2048+0 records in
+2048+0 records out
+16777216 bytes (16.0MB) copied, 7.185012 seconds, 2.2MB/s
+```
 # how to get device name fo SD or MMC card
 
 `mmc_info` - simple miZy tool - display name / devname / type for every active storage cards  

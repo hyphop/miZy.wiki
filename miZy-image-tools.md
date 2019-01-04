@@ -1,9 +1,9 @@
 ## How To  SAVE / DUMP / STORE / RESTORE / COPY / CLEAR  miZy images
 
-basic miZy image size is 16M or 8M its same for SD MMC of SPI
+basic miZy image size is 16MB or 8MB its same for SD MMC of SPI
 
 * MMC / SD image have addition 8192 bytes header, full image size is 16785408 bytes
-* SPI image started from 0 offset and have normal 16M = 16777216 bytes 
+* SPI image started from 0 offset and have normal 16MB = 16777216 bytes 
 
 some arithmetic 
 * 16785408 / 8192 = 2049 for MMC / SD

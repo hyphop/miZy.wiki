@@ -1,7 +1,7 @@
 ## some overlay commands
 
 + `overlay info` - show some info about overlay image 
-+ `overlay safe -f` - save change to persistent storage
++ `overlay save -f` - save change to persistent storage
 + `overlay.gz2jffs` - convert tar.gz user data to jffs (last system can store user data as raw tar.gz format just on block device without any file system )
 
 ## examples 

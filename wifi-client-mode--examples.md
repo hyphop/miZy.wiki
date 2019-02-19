@@ -10,6 +10,7 @@
 
 2. `wifi.config s1-art.cam2-1.49 12345678` - add this ap 
 3. `wifi.reconfig` - reconfig wifi manager
+    or `wifi.mode ap now` - restart WIFI in client mode if u configured as AP mode
 4. `wifi.status` - show wifi status
 
 ```

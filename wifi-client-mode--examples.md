@@ -1,5 +1,5 @@
 
-## add new wifi ap 
+## now to connect to new wifi network 
 
 1. `wifi.scan` - scan net
 

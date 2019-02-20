@@ -10,6 +10,9 @@ we make huge work and optimization for quick boot and suitable tiny size
 
 ## spi flash is 
 * cheep
+* no need extra storage like SD / USB / MMC 
+* alternative boot ( for example rescue/setup mode) if main system stored on MMC / SD / USB is fail
+* good power saving
 * solid
 * stable
 * extreme durable
@@ -19,7 +22,9 @@ we make huge work and optimization for quick boot and suitable tiny size
 mizy OS - suitable for automate batch mode SPI write, for mass production 
 via mizy developer framework (quick fast advanced - no need anything - need only USB cable for BURN os into SPI flash via USB )  
 
-## demo firmware images 
+miZy OS - nice choose for many issue
+
+## demo firmware images for test
 
 * https://github.com/hyphop/miZy/releases
 
@@ -28,5 +33,5 @@ via mizy developer framework (quick fast advanced - no need anything - need only
  
 ## more about miZy
 
-https://github.com/hyphop/miZy
-https://hyphop.github.io/mizy
+* https://github.com/hyphop/miZy
+* https://hyphop.github.io/mizy

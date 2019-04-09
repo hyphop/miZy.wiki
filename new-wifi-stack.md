@@ -9,17 +9,17 @@
 * wifi.scan    - сканирование сети вывод списка видимых станций
 * wifi.client.test - проверка подключения 
 
-`wifi.clint.test "NETWORK NAME" "PASSWORD"` - проверка
-`add=1 wifi.clint.test "NETWORK NAME" "PASSWORD"` - проверка и добавление станции в случае успеха 
+* `wifi.clint.test "NETWORK NAME" "PASSWORD"` - проверка
+* `add=1 wifi.clint.test "NETWORK NAME" "PASSWORD"` - проверка и добавление станции в случае успеха 
 
 * wifi.disconnect - временное отключение
 * wifi.connect    - возобновление подключения
 
 * wifi.config     - составление списка станций доступных для wifi соединения 
 
-`wifi.config -reset` - очистить весь список станций
-`wifi.config "NETWORK NAME " "PASSWORD" - добавить станцию`
-`wifi.config - отобразить конфигурацию станций`
+* `wifi.config -reset` - очистить весь список станций
+* `wifi.config "NETWORK NAME " "PASSWORD" - добавить станцию`
+* `wifi.config - отобразить конфигурацию станций`
 
 * wifi.logs - вывод лога
 * wifi.off  - полная де активация wifi 

@@ -9,7 +9,7 @@
 * `wifi.scan`    - сканирование сети вывод списка видимых станций
 * `wifi.client.test` - проверка подключения 
 * `wifi.clint.test "NETWORK NAME" "PASSWORD"` - проверка
-* `add=1 wifi.clint.test "NETWORK NAME" "PASSWORD"` - проверка и добавление станции в случае успеха 
+* `add=1 wifi.client.test "NETWORK NAME" "PASSWORD"` - проверка и добавление станции в случае успеха 
 * `wifi.disconnect` - временное отключение
 * `wifi.connect`    - возобновление подключения
 * `wifi.config`     - составление списка станций доступных для wifi соединения 

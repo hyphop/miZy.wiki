@@ -1,4 +1,6 @@
-# usage example 
+# usage example
+
+![gpio_safe](pics/wiki/orange_pi_zero.safe.jpg)
 
 `gpioadm /etc/gpioadm.restore.conf`
 

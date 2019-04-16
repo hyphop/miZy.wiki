@@ -2,7 +2,9 @@
 
 # usage example
 
-short 3.3V + PA03 - before boot 
+short 3.3V + PA03 - before boot - acivate `config_safe` and restore default network configs but not save it, and used before reboot! 
+
+next line must run before system started 
 
 `gpioadm /etc/gpioadm.restore.conf`
 

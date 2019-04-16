@@ -2,6 +2,8 @@
 
 # usage example
 
+short 3.3V + PA03 - before boot 
+
 `gpioadm /etc/gpioadm.restore.conf`
 
 # config example 1

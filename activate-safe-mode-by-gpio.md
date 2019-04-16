@@ -1,6 +1,6 @@
-# usage example
+![gpio_safe](https://github.com/hyphop/miZy/blob/master/pics/wiki/orange_pi_zero.safe.jpg)
 
-![gpio_safe](pics/wiki/orange_pi_zero.safe.jpg)
+# usage example
 
 `gpioadm /etc/gpioadm.restore.conf`
 

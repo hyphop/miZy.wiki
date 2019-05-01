@@ -15,5 +15,7 @@ login to device and run this commands in shell
 + `image_copy_sd_spi yes` - copy from sd to spi 
 + `reboot` - remove sd card before reboot
 
-# READ MORE about SPI
+## READ MORE about SPI
 + https://github.com/hyphop/miZy/wiki/SPI-images-MMC-images
++ https://github.com/hyphop/miZy/wiki/miZy-bootable-from-SPI-flash
+

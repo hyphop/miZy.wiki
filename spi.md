@@ -15,7 +15,25 @@ login to device and run this commands in shell
 + `image_copy_sd_spi yes` - copy from sd to spi 
 + `reboot` - remove sd card before reboot
 
+# write SPI in FEL mode
+
+# write image to device in FEL mode
+
+anothe way to write SPI flash is FEL mode via sunxi-fel tools
+
+check spi flash size
+```
+./tools/fel_spi_info
+Manufacturer: Winbond (EFh), model: 40h, size: 16777216 bytes.
+```
+ok! write image - u can write any image size <= flash size
+
+examples
+
+`sunxi-fel -p spiflash-write 0 firmwares/mizy_spi_flash_demo-8M.bin`
+`./tools/fel_spi_write firmwares/orange_pi_zero_hyphop_mizy_spi_flash_demo-8M.bin`
+
 ## READ MORE about SPI
 + https://github.com/hyphop/miZy/wiki/SPI-images-MMC-images
 + https://github.com/hyphop/miZy/wiki/miZy-bootable-from-SPI-flash
-
++ https://github.com/hyphop/miZy-spi-image-builder/blob/master/README.md

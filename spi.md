@@ -1,6 +1,7 @@
 # SPI note
 
-**necessary 16MB SPI flash size** (or 8MB for some images)
+**necessary 16MB SPI flash size** (or 8MB for some images), W25q128 is good choise for miZy 
+https://www.aliexpress.com/af/W25q128.html?SearchText=W25q128
 
 NOTE: default Orange Pi Zero **onboard 2MB SPI to small**, it necessary replace to another
 NOTE: default **Orange Pi R1 16MB SPI** is OK

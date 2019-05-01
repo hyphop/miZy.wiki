@@ -18,9 +18,7 @@ login to device and run this commands in shell
 
 # write SPI in FEL mode
 
-# write image to device in FEL mode
-
-anothe way to write SPI flash is FEL mode via sunxi-fel tools
+anothe way to write SPI flash is FEL mode direct by usb cable via sunxi-fel tools
 
 check spi flash size
 ```
